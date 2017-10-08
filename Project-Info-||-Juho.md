@@ -1,0 +1,1 @@
+Homelett is a functional interactive dynamic web project getting the data from a cloud API. It is a web application with Twitter Bootstrap and responsive web design. Responsibles for front end design (HTML, CSS), coding (JavaScript) and creating the design prototypes using Model–view–controller (MVC) architectural pattern.
